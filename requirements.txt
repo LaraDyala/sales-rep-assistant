@@ -1,0 +1,7 @@
+pandas
+fastapi[standard]
+streamlit>=1.68
+plotly>=6
+requests
+pytest
+scikit-learn==1.10.0

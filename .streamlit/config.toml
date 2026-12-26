@@ -1,0 +1,42 @@
+# Theme tokens – see DESIGN.md for the reasoning and contrast checks.
+[client]
+toolbarMode = "minimal"
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+baseFontSize = 16
+baseRadius = "0.625rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.light]
+primaryColor = "#0B7A6F"
+backgroundColor = "#F6F7F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#111827"
+borderColor = "#E5E7EB"
+linkColor = "#0B7A6F"
+dataframeHeaderBackgroundColor = "#F1F3F6"
+dataframeHeaderTextColor = "#4B5563"
+chartCategoricalColors = ["#0E9384", "#F47230", "#6A4CE2"]
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F7F9"
+
+[theme.dark]
+primaryColor = "#2BB3A3"
+backgroundColor = "#0D1117"
+secondaryBackgroundColor = "#161B22"
+textColor = "#E6EDF3"
+borderColor = "#2A313C"
+linkColor = "#2BB3A3"
+dataframeHeaderBackgroundColor = "#1C222B"
+dataframeHeaderTextColor = "#9AA4B2"
+chartCategoricalColors = ["#1FA898", "#E76624", "#9887EF"]
+
+[theme.dark.sidebar]
+backgroundColor = "#0F141A"
+secondaryBackgroundColor = "#161B22"
